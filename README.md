@@ -1,4 +1,4 @@
-# FinaSU v2.0.6 + SUSFS v2.4.0 for iQOO Neo8 (PD2301)
+# FinaSU v2.1.1 (33448) + SUSFS v2.4.0 for iQOO Neo8 (PD2301)
 
 适用于 vivo iQOO Neo8（型号 V2301A，代号 PD2301，SM8475）OriginOS 6 / Android 16，系统版本 `PD2301_A_16.3.17.0.W10.V000L1`。
 
@@ -7,7 +7,7 @@
 | 项目 | 版本 |
 | --- | --- |
 | 内核 | Linux 5.10.246-gki-g8c3d0d7851ff |
-| 管理器 | FinaSU v2.0.6（提交 2021267c） |
+| 管理器 | FinaSU v2.1.1（33448，提交 19ab34b1） |
 | SUSFS | v2.4.0，内置内核（Release AK3 已集成） |
 
 ## 目录结构
@@ -21,7 +21,7 @@
 ## 说明
 
 - 内核基于 vivo 官方 SM8475 Android 16 源码（16.3.17.0）。
-- 管理器内核代码来自 FinaSU 提交 `2021267c`，放在 `manager-kernel/`。
+- 管理器内核代码来自 FinaSU 提交 `19ab34b1`（v2.1.1），放在 `manager-kernel/`。
 - Release 中的 FinaSU 16.3.17.0 AK3 已集成 SUSFS v2.4.0 内核补丁并启用 `CONFIG_KSU_SUSFS`，无需额外刷入 LKM 模块。
 - `susfs/` 来自 `simonpunk/susfs4ksu` 的 `gki-android12-5.10` 分支快照。
 - `susfs-lkm/` 来自 `inforcqb/susfs4ksu-lkm` 提交 `ee27224`，已移除与代码无关的代理说明文件。
